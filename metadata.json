@@ -1,0 +1,6 @@
+{
+  "name": "JeevanCare AI",
+  "description": "Accessible multilingual Indian healthcare discovery, AI Saathi navigation, verified facility onboarding, and emergency coordination powered by Google Maps Platform and Gemini.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
